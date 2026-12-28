@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:16:54.966Z",
+  "generated_at": "2026-12-28T06:16:28.612Z",
   "items": {
     "problem:1268": {
       "kind": "problem",
@@ -226,6 +226,19 @@
       "path": "math/0001-derivatives-and-gradients",
       "first_solved_at": "2026-12-24T07:16:54.285Z",
       "last_pushed_at": "2026-12-24T07:16:54.285Z"
+    },
+    "problem:1281": {
+      "kind": "problem",
+      "id": "1281",
+      "title": "Tensor Puzzle: Sequence Mask by Lengths",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1281",
+      "path": "problems/1281-tensor-puzzle-sequence-mask-by-lengths",
+      "first_solved_at": "2026-12-28T06:16:27.806Z",
+      "last_pushed_at": "2026-12-28T06:16:27.806Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
